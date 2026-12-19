@@ -7,7 +7,8 @@ import {
 } from 'lucide-react'
 import {
   SiPython, SiJavascript, SiHtml5, SiDjango, SiPostgresql,
-  SiGit, SiGithub, SiPostman, SiApache, SiReact, SiBootstrap
+  SiGit, SiGithub, SiPostman, SiApache, SiReact, SiBootstrap,
+  SiDocker, SiKubernetes
 } from 'react-icons/si'
 
 const github = 'https://github.com/LeelaSunitha'
@@ -44,6 +45,10 @@ const skills = [
     { name: 'Postman', Icon: SiPostman, color: '#ff6c37' },
     { name: 'React', Icon: SiReact, color: '#61dafb' },
     { name: 'Bootstrap', Icon: SiBootstrap, color: '#7952b3' }
+  ]},
+  { title: 'Containerization & Orchestration', items: [
+    { name: 'Docker', Icon: SiDocker, color: '#2496ed' },
+    { name: 'Kubernetes', Icon: SiKubernetes, color: '#326ce5' }
   ]},
   { title: 'Engineering', items: [
     { name: 'Workflow configuration', Icon: Workflow, color: '#64dfc5' },
